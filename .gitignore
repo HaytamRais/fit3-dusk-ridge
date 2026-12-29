@@ -1,0 +1,11 @@
+/build/
+/dist/
+/tools/
+__pycache__/
+
+# Private signing key: never publish
+signing/
+*.p12
+*.jks
+*.keystore
+password.txt
