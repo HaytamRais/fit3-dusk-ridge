@@ -77,4 +77,8 @@ To build the phone app, see [band-turns/README.md](band-turns/README.md#build).
 
 The scenery, animals and weather icons are original, drawn by the scripts in this repository. The battery icon was drawn by R390 Studio. No Samsung files, artwork or firmware are included. The code and docs were written with the help of Claude, an AI assistant.
 
+## Licence
+
+[MIT](LICENSE): use it, change it and share it, as long as you keep the copyright notice. The licence covers this project's own work. The battery icon drawn by R390 Studio and the Oswald typeface belong to their authors.
+
 Samsung, Galaxy and Google Maps are trademarks of their owners.
